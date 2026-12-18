@@ -1170,8 +1170,7 @@ h3 {
     flex-wrap: wrap;
   }
 
-  .nav:not(.is-open) {}
-
+  
   html:not(.js) .nav {
     flex-basis: 100%;
   }
