@@ -1,0 +1,13 @@
+{
+  "name": "oberlo",
+  "version": "1.0.0",
+  "description": "Site de démonstration d'une concession automobile (HTML, CSS, JavaScript).",
+  "private": true,
+  "license": "MIT",
+  "type": "module",
+  "engines": { "node": ">=18" },
+  "scripts": {
+    "start": "node scripts/serve.mjs",
+    "verifier": "node scripts/verifier.mjs"
+  }
+}
